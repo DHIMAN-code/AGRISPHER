@@ -1,12 +1,9 @@
-# Site settings
 title: AGRISPHER
-description: "Smart Farming Project - GitHub Pages site"
+description: "Smart Farming Project"
 author: Dhiman
 
-# Theme
 theme: jekyll-theme-primer
 
-# Plugins (these are supported by GitHub Pages)
 plugins:
   - jekyll-seo-tag
   - jekyll-paginate
@@ -15,11 +12,7 @@ plugins:
   - jekyll-default-layout
   - jekyll-titles-from-headings
 
-# Pagination (optional, only if you plan to use it)
-paginate: 5
-paginate_path: "page:num"
-
-# Exclude these files/folders from build
+# Exclude folders/files that should not be part of the website
 exclude:
   - node_modules
   - vendor
@@ -29,7 +22,3 @@ exclude:
   - package-lock.json
   - README.md
   - LICENSE
-
-# GitHub Metadata (auto-detects repo)
-github:
-  is_project_page: true
