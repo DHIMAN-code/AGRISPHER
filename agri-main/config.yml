@@ -1,0 +1,5 @@
+name: My GitHub Pages Site
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-paginate
